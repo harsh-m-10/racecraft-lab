@@ -3566,7 +3566,15 @@
       "season": 2026,
       "session": "Race",
       "status": "failed"
+    },
+    "2026-23-Qualifying": {
+      "ingested_at": "2026-12-05T21:42:25+00:00",
+      "laps": 0,
+      "round": 23,
+      "season": 2026,
+      "session": "Qualifying",
+      "status": "ok"
     }
   },
-  "updated_at": "2026-12-05T12:54:37+00:00"
+  "updated_at": "2026-12-05T21:42:25+00:00"
 }
